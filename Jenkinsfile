@@ -37,3 +37,4 @@ pipeline {
             echo 'Une erreur est survenue dans le pipeline.'
         }
     }
+}
